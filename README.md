@@ -6,7 +6,7 @@ This project tests whether retrieval-augmented generation (RAG) and light fine-t
 
 | Path | What it is |
 |---|---|
-| `MIC_RAG_final_kaggle.ipynb` | Final notebook. Runs the full pipeline on Kaggle (2x T4, Internet on). |
+| `RAG_plus_Qlora.ipynb` | Final notebook. Runs the full pipeline on Kaggle (2x T4, Internet on). |
 | `section11_cmva_cells.py` | Earlier cell-by-cell version of the prompted experiments. |
 | `section12_qlora_cells.py` | Earlier cell-by-cell version of the QLoRA fine-tuning. |
 | `section13_scaleup_judge_cells.py` | Earlier cell-by-cell version of the LLM judge. |
